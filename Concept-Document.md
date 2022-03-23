@@ -12,7 +12,7 @@
 
 # 1. Game Overview
 
-- **Title:** 
+- **Title:** Dungeon Breakout
 - **Platform:** PC
 - **Genre:** RPG
 - **Rating:** ESRB; E for Everyone
@@ -23,12 +23,12 @@
 # 2. Game Features
 
 ## Unique Distinguishing Points
--2 unique regions for you to explore, along with a small tutorial region to help bring the player in. To unlock the next region you need a key from the boss.
+- 2 unique regions for you to explore, along with a small tutorial region to help bring the player in. To unlock the next region you need a key from the boss.
 
--Unique artstyle with pixel graphics.
+- Unique artstyle with pixel graphics.
 
 ## Other Features
--Battle system is turn based like RPGs like Pokemon.
+- Battle system is turn based like RPGs like Pokemon.
 
 # 3. Game Objectives
 
