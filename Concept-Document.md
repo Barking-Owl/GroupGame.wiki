@@ -26,7 +26,7 @@
 
 
 ## Other Features
-
+-Battle system is turn based like RPGs like Pokemon.
 
 # 3. Game Objectives
 
