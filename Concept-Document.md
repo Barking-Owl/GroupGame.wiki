@@ -32,6 +32,7 @@
 
 # 3. Game Objectives
 
+Your objective is to guide HERO to break out of the dungeon and defeat the Dungeonmaster and free the village from his evil.
 
 # 4. Game Synopsis
 You guide HERO to escape the dungeon. However, in the end you must confront the Dungeonmaster and their henchman - as they hold the keys that are needed to bring the HERO to freedom. However, their enemies are many, such as elves and other minions of the Dungeonmaster. 
