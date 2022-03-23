@@ -22,7 +22,7 @@
 
 Dungeon Breakout is a traditional Dungeon RPG, where the player must guide a character to freedom for both themselves and the village, by defeating the monsters and their Dungeonmaster. However, they are faced with high stakes, the Dungeonmaster is much stronger than they are, even without their army of minions. However, the hero is smart, and uses their various tricks to come out on top.
 
-_Guide the Hero as they break out of the Dungeon, and break both their chains and their own village's! _
+_Guide the Hero as they break out of the Dungeon, and break both their chains and their own village's!_
 
 # 2. Game Features
 
