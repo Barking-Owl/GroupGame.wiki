@@ -25,7 +25,7 @@
 ## Unique Distinguishing Points
 -2 unique regions for you to explore, along with a small tutorial region to help bring the player in. To unlock the next region you need a key from the boss.
 
--Unique artstyle.
+-Unique artstyle with pixel graphics.
 
 ## Other Features
 -Battle system is turn based like RPGs like Pokemon.
