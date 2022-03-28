@@ -16,7 +16,7 @@
 - **Platform:** PC
 - **Genre:** RPG
 - **Rating:** ESRB; E for Everyone
-- **Target:** 
+- **Target:** Casual gamers who prefer more traditional RPGs
 
 ## High Concept
 
@@ -31,15 +31,17 @@ _Guide the Hero as they break out of the Dungeon, and break both their chains an
 
 - Unique artstyle with pixel graphics.
 
+- Battle system that asks the player to manage resources fighting enemies, who are the main source of better equipment/more resources apart from finding chests
+
 ## Other Features
-- Battle system is turn based like RPGs like Pokemon.
+- Battle system is a turn-based RPG, like Pokémon.
 
 # 3. Game Objectives
 
-Your objective is to guide HERO to break out of the dungeon and defeat the Dungeonmaster and free the village from his evil.
+Your objective is to guide the HERO, Charlie Archer, to break out of the dungeon and defeat the Dungeonmaster and free the village from his evil.
 
 # 4. Game Synopsis
-You guide HERO to escape the dungeon. However, in the end you must confront the Dungeonmaster and their henchman - as they hold the keys that are needed to bring the HERO to freedom. However, their enemies are many, such as elves and other minions of the Dungeonmaster. 
+You guide the HERO, Charlie Archer, to escape the dungeon. However, in the end you must confront the Dungeonmaster and their henchman - as they hold the keys that are needed to bring the HERO to freedom. However, their enemies are many, such as elves and other minions of the Dungeonmaster. 
 
 ## Setting
 The setting is a Medieval fantasy dungeon with an overworld outside once the player defeats the Dungeonmaster, the big boss.
