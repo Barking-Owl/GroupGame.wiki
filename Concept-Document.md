@@ -38,7 +38,7 @@ _Guide the Hero as they break out of the Dungeon, and break both their chains an
 
 # 3. Game Objectives
 
-Your objective is to guide the HERO, Charlie Archer, to break out of the dungeon and defeat the Dungeonmaster and free the village from his evil.
+Your objective is to guide the HERO, Charlie Archer, to break out of the dungeon and defeat the Dungeonmaster and free the village from his evil. On a smaller scale, you must defeat enemies and the boss to progress. The boss carries the key that you need to go to the next room, and to be able to challenge the boss on a more even playing field you must collect items more powerful than what you start out with. 
 
 # 4. Game Synopsis
 You guide the HERO, Charlie Archer, to escape the dungeon. However, in the end you must confront the Dungeonmaster and their henchman - as they hold the keys that are needed to bring the HERO to freedom. However, their enemies are many, such as elves and other minions of the Dungeonmaster. 
