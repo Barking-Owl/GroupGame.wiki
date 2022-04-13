@@ -17,7 +17,7 @@ This is for sprites, sounds, and music. Sprites are required - sounds and music 
 | Asset Name        | Artist           | Completed?  |
 | ------------- |:-------------:| -----:|
 | Charlie Archer      | Barking-Owl | YES |
-| Basic Enemy (Melee)     | Barking-Owl      |   NO |
+| Basic Enemy (Melee)     | Barking-Owl      |   YES |
 | Basic Enemy (Ranged)     | Barking-Owl      |   NO |
 | Basic Enemy (Armored)     | Barking-Owl      |   NO |
 | Dungeon Floor | Barking-Owl      |    YES |
