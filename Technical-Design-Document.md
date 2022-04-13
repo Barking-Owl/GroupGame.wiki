@@ -1,7 +1,8 @@
 **PREFACE:** The version of the game will be on **Unity 2020.3.26f1**.
 
-# 0 - Table of Contents
+# 0. Table of Contents
 1. [Asset List](#1-asset-list)
+   - Credits
 2. [Class Coding Assignments](#2-class-coding-assignments)
 3. [Coding Organization](#3-coding-organization)
    - UML Diagram
@@ -11,11 +12,27 @@
 
 # 1. Asset List
 
+This is for sprites, sounds, and music. Sprites are required - sounds and music can come later once the primary requirements of project are fulfilled. Name will be your GitHub name.
+
+| Asset Name        | Artist           | Completed?  |
+| ------------- |:-------------:| -----:|
+| Charlie Archer      | Barking-Owl | YES |
+| Basic Enemy      | Barking-Owl      |   NO |
+| Dungeon Floor | Barking-Owl      |    YES |
+| Dungeon Wall | Barking-Owl      |    YES |
+| Outside Floor | Barking-Owl      |    YES |
+
+## Credits
+
+For assets made by others. 
+
 # 2. Class Coding Assignments
 
 # 3. Coding Organization
 
 ## UML Diagram
+
+We had Visual Studio make a UML Diagram.
 
 # 4. Coding Conventions 
 
