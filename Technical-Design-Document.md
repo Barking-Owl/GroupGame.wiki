@@ -1,4 +1,4 @@
-**PREFACE:** The version of the game will be on **Unity 2020.3.26f1**.
+**PREFACE:** The version of the game will be on **Unity 2020.3.26f1**. Question marks are low priority assets.
 
 # 0. Table of Contents
 1. [Asset List](#1-asset-list)
@@ -17,16 +17,66 @@ This is for sprites, sounds, and music. Sprites are required - sounds and music 
 | Asset Name        | Artist           | Completed?  |
 | ------------- |:-------------:| -----:|
 | Charlie Archer      | Barking-Owl | YES |
-| Basic Enemy      | Barking-Owl      |   NO |
+| Basic Enemy (Melee)     | Barking-Owl      |   NO |
+| Basic Enemy (Ranged)     | Barking-Owl      |   NO |
+| Basic Enemy (Armored)     | Barking-Owl      |   NO |
 | Dungeon Floor | Barking-Owl      |    YES |
 | Dungeon Wall | Barking-Owl      |    YES |
 | Outside Floor | Barking-Owl      |    YES |
+| Boss (Based on Basic Melee Enemy) | Barking-Owl      |    NO (Depends on Basic Enemy (Melee)) |
+
+Tiles will be based on prefabs and are placed accordingly (cubes with sprite as that material in the overworld, one cube or square is one tile). The projection is orthographic and based on **Unity 3D**.
+
+## UI Elements
+
+Because the game will have an inventory system and it is also an RPG, with the player being able to make various moves on their turn, there will be some requirements for the UI.
+
+| Asset Name        | Artist           | Completed?  |
+| ------------- |:-------------:| -----:|
+| Overworld BG      | Barking-Owl | NO |
+| Regular Battle BG     | Barking-Owl      |   NO |
+| Boss Battle BG     | Barking-Owl      |   NO |
+| Inventory Icon     | Barking-Owl      |   NO |
+| Health Hearts     | Barking-Owl      |   YES |
+| Attack Icons(?)     | Barking-Owl      |   NO |
+| Inventory Grid     | Barking-Owl      |   NO |
+
+Items will be presented like a list. Icons for each of them are currently low priority.
+
+## Level Design
+
+The battle is simply putting your character on the left side and the enemy on the right, and with the battle UI/options on the bottom. For the rest, there are these levels:
+
+* Tutorial Dungeon
+
+* First Dungeon
+
+* Overworld
 
 ## Credits
 
-For assets made by others. 
+For assets made by others. Currently blank.
 
 # 2. Class Coding Assignments
+
+Some classes, such as game manager will be worked on by the whole team. For others, it will mostly be a solo effort.
+
+| Class Name        | Programmer           | Completed?  |
+| ------------- |:-------------:| -----:|
+| Game Manager      | All | NO |
+| Canvas Managers     | All/TBD      |   NO |
+| Player's Script     | Campinator      |   NO |
+| Enemy's Script (Basic)     | tcpeoples      |   NO |
+| Boss Script(?)     | All/TBD      |   NO (For now depends on enemy script) |
+| Battle Script     | Barking-Owl      |   NO |
+| Inventory     | All      |   NO |
+| Chest/Loot(?)     | All/TBD      |   NO |
+
+Enemy will have a script, it will have variables, and those will be determined by the enemy prefab. Spawning enemies will be done in the level editor.
+
+Since enemies are the source of loot, same with the boss (could simply check a boolean if they are the boss for prefabs), the chest script is low priority.
+
+As it seems the boss will be too similar to the enemy, for now they will use the enemy script.
 
 # 3. Coding Organization
 
@@ -43,6 +93,8 @@ We had Visual Studio make a UML Diagram.
 * Stats have an all-cap code. Such as DEF, or ATK, or HP, or SPD.
 
 * Materials are named Material_NAME.
+
+* Sounds and Music are Sound_NAME and Track_NAME respectively, if we get to them.
 
 Where NAME is the name of the thing in question.
 
