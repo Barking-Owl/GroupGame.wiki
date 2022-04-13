@@ -9,15 +9,15 @@
 5. [Other](#5-other)
    - Branching Policy
 
-# 1 - Asset List
+# 1. Asset List
 
-# 2 - Class Coding Assignments
+# 2. Class Coding Assignments
 
-# 3 - Coding Organization
+# 3. Coding Organization
 
 ## UML Diagram
 
-# 4 - Coding Conventions 
+# 4. Coding Conventions 
 
 * If a sprite is just one sprite, like a tile, it should be named Sprite_NAME.
 
@@ -29,7 +29,7 @@
 
 Where NAME is the name of the thing in question.
 
-# 5 - Other
+# 5. Other
 
 ## Branching Policy
 
