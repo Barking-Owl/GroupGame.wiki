@@ -18,12 +18,12 @@ This is for sprites, sounds, and music. Sprites are required - sounds and music 
 | ------------- |:-------------:| -----:|
 | Charlie Archer      | Barking-Owl | YES |
 | Basic Enemy (Melee)     | Barking-Owl      |   YES |
-| Basic Enemy (Ranged)     | Barking-Owl      |   NO |
-| Basic Enemy (Armored)     | Barking-Owl      |   NO |
+| Basic Enemy (Ranged)     | Barking-Owl      |   YES |
+| Basic Enemy (Armored)     | Barking-Owl      |   YES |
 | Dungeon Floor | Barking-Owl      |    YES |
 | Dungeon Wall | Barking-Owl      |    YES |
 | Outside Floor | Barking-Owl      |    YES |
-| Boss (Based on Basic Melee Enemy) | Barking-Owl      |    NO (Depends on Basic Enemy (Melee)) |
+| Boss (Based on Basic Melee Enemy) | Barking-Owl      |    YES (Depends on Basic Enemy (Melee)) |
 
 Tiles will be based on prefabs and are placed accordingly (cubes with sprite as that material in the overworld, one cube or square is one tile). The projection is orthographic and based on **Unity 3D**.
 
