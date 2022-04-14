@@ -33,9 +33,9 @@ Because the game will have an inventory system and it is also an RPG, with the p
 
 | Asset Name        | Artist           | Completed?  |
 | ------------- |:-------------:| -----:|
-| Overworld BG      | Barking-Owl | NO |
-| Regular Battle BG     | Barking-Owl      |   NO |
-| Boss Battle BG     | Barking-Owl      |   NO |
+| Overworld BG      | Barking-Owl | YES |
+| Regular Battle BG     | Barking-Owl      |   YES |
+| Boss Battle BG     | Barking-Owl      |   YES |
 | Menu & Inventory Icon     | Campinator      |   NO |
 | Item Icons(?)     | Campinator      |   NO |
 | Health Hearts     | Barking-Owl      |   YES |
