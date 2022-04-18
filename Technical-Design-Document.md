@@ -108,7 +108,7 @@ We had Visual Studio make a UML Diagram.
 
 * If a sprite is an entire sheet, it should be named Spritesheet_NAME.
 
-* Stats have an all-cap code. Such as DEF, or ATK, or HP, or SPD.
+* Stats are all lower case, such as hitpoints.
 
 * Materials are named Material_NAME.
 
