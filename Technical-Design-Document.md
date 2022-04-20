@@ -1,4 +1,4 @@
-**PREFACE:** The version of the game will be on **Unity 2020.3.26f1**. Question marks are low priority assets.
+**PREFACE:** The version of the game will be on **Unity 2020.3.26f1**. Question marks are low priority assets and may not be on the first release.
 
 # 0. Table of Contents
 1. [Asset List](#1-asset-list)
@@ -36,11 +36,11 @@ Because the game will have an inventory system and it is also an RPG, with the p
 | Overworld BG      | Barking-Owl | YES |
 | Regular Battle BG     | Barking-Owl      |   YES |
 | Boss Battle BG     | Barking-Owl      |   YES |
-| Menu & Inventory Icon     | Campinator      |   NO |
+| Menu & Inventory Icon(?)     | Campinator      |   NO |
 | Item Icons(?)     | Campinator      |   NO |
-| Health Hearts     | Barking-Owl      |   YES |
+| Health Hearts     | Barking-Owl      |   YES (May also just use number) |
 | Attack Icons(?)     | Barking-Owl      |   NO |
-| Inventory Grid (Box with Gradient)     | Campinator      |   NO |
+| Inventory Grid (Box with Gradient) (?)    | Campinator      |   NO |
 
 Items will be presented like a list. Icons for each of them are currently low priority.
 
@@ -65,16 +65,16 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 | Class Name        | Programmer           | Completed?  |
 | ------------- |:-------------:| -----:|
 | Game Manager      | All | NO |
-| Canvas Managers     | All/TBD      |   NO |
+| Canvas Managers     | All/TBD      |   NO (especially Battle Manager) |
 | Player's Script     | Campinator      |   NO |
 | Enemy's Script (Basic)     | tcpeoples      |   NO |
 | Boss Script(?)     | All/TBD      |   NO (For now depends on enemy script) |
 | Battle Script     | Barking-Owl      |   NO |
-| Inventory     | All      |   NO |
+| Inventory(?)     | All      |   NO |
 | Item/Weapons     | Campinator      |   NO |
 | Chest/Loot(?)     | All/TBD      |   NO |
 
-The canvas manager will mainly be a matter of making it interact with menu options and especially inventory.
+The canvas manager will mainly be a matter of making it interact with menu options and especially inventory if that is implemented. The battle canvas is the most complex one and will interact with a battlemanager script.
 
 Enemy will have a script, it will have variables, and those will be determined by the enemy prefab. Spawning enemies will be done in the level editor.
 
@@ -82,7 +82,7 @@ Since enemies are the source of loot, same with the boss (could simply check a b
 
 Each item/weapon is its own object, and the inventory stores these in its list. Player will choose the item based on its index.
 
-The inventory is displayed like a list, in its contents.
+The inventory is displayed like a list, in its contents. However, there may not be an inventory system, and instead there will be a simplified version of it. The items below are necessary, but the shortsword may replace the knife, and only the healing potion will accumulate stocks. The shield will be automatically equipped, and the "items" option in the battle will simply go to a heal, with a number corresponding to the number of potions the player has.
 
 As it seems the boss will be too similar to the enemy, for now they will use the enemy script.
 
@@ -91,7 +91,7 @@ As it seems the boss will be too similar to the enemy, for now they will use the
 | Starter Knife      | Campinator | NO |
 | Shortsword      | Campinator | NO |
 | Healing Potion      | Campinator | NO |
-| Bow      | Campinator | NO |
+| Bow(?)      | Campinator | NO |
 | Shield      | Campinator | NO |
 
 The player will have two item slots, weapon, and utility. They can't hold more than one weapon, for instance. The shield is a utility item, and switching takes a turn. 
