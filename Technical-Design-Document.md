@@ -36,13 +36,13 @@ Because the game will have an inventory system and it is also an RPG, with the p
 | Overworld BG      | Barking-Owl | YES |
 | Regular Battle BG     | Barking-Owl      |   YES |
 | Boss Battle BG     | Barking-Owl      |   YES |
-| Menu & Inventory Icon(?)     | Campinator      |   NO |
-| Item Icons(?)     | Campinator      |   NO |
+| Menu & Inventory Icon(?)     | Campinator      |   CUT |
+| Item Icons(?)     | Campinator      |   CUT |
 | Health Hearts     | Barking-Owl      |   YES (May also just use number) |
-| Attack Icons(?)     | Barking-Owl      |   NO |
-| Inventory Grid (Box with Gradient) (?)    | Campinator      |   NO |
+| Attack Icons(?)     | Barking-Owl      |   CUT |
+| Inventory Grid (Box with Gradient) (?)    | Campinator      |   CUT |
 
-Items will be presented like a list. Icons for each of them are currently low priority.
+Items would have been presented like a list. Icons for each of them are currently low priority.
 
 ## Level Design
 
@@ -53,6 +53,8 @@ The battle is simply putting your character on the left side and the enemy on th
 * First Dungeon
 
 * Overworld
+
+Due to time, we may simply have the first two, and the game will end by defeating a boss at the second.
 
 ## Credits
 
@@ -65,24 +67,24 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 | Class Name        | Programmer           | Completed?  |
 | ------------- |:-------------:| -----:|
 | Game Manager      | All | NO |
-| Canvas Managers     | All/TBD      |   NO (especially Battle Manager) |
+| Canvas Managers     | All/TBD      |   NO  |
 | Player's Script     | Campinator      |   NO |
 | Enemy's Script (Basic)     | tcpeoples      |   NO |
-| Boss Script(?)     | All/TBD      |   NO (For now depends on enemy script) |
+| Boss Script(?)     | All/TBD      |   CUT (Depends on Enemy Script) |
 | Battle Script     | Barking-Owl      |   NO |
-| Inventory(?)     | All      |   NO |
+| Inventory(?)     | All      |   CUT |
 | Item/Weapons     | Campinator      |   NO |
-| Chest/Loot(?)     | All/TBD      |   NO |
+| Chest/Loot(?)     | All/TBD      |   CUT |
 
-The canvas manager will mainly be a matter of making it interact with menu options and especially inventory if that is implemented. The battle canvas is the most complex one and will interact with a battlemanager script.
+The canvas manager will mainly be a matter of making it interact with menu options. The battle canvas is the most complex one and will interact with a battlemanager script.
 
 Enemy will have a script, it will have variables, and those will be determined by the enemy prefab. Spawning enemies will be done in the level editor.
 
-Since enemies are the source of loot, same with the boss (could simply check a boolean if they are the boss for prefabs), the chest script is low priority.
+Since enemies are the source of loot, same with the boss (could simply check a boolean if they are the boss for prefabs), the chest script is low priority (**Cut** due to time).
 
-Each item/weapon is its own object, and the inventory stores these in its list. Player will choose the item based on its index.
+Each item/weapon is its own object, and the inventory stores these in its list. Player will choose the item based on its index **(CUT)**.
 
-The inventory is displayed like a list, in its contents. However, there may not be an inventory system, and instead there will be a simplified version of it. The items below are necessary, but the shortsword may replace the knife, and only the healing potion will accumulate stocks. The shield will be automatically equipped, and the "items" option in the battle will simply go to a heal, with a number corresponding to the number of potions the player has.
+**(CUT)** The inventory is displayed like a list, in its contents. However, there may not be an inventory system, and instead there will be a simplified version of it. The items below are necessary, but the shortsword may replace the knife, and only the healing potion will accumulate stocks. The shield will be automatically equipped, and the "items" option in the battle will simply go to a heal, with a number corresponding to the number of potions the player has.
 
 As it seems the boss will be too similar to the enemy, for now they will use the enemy script.
 
@@ -94,7 +96,7 @@ As it seems the boss will be too similar to the enemy, for now they will use the
 | Bow(?)      | Campinator | NO |
 | Shield      | Campinator | NO |
 
-The player will have two item slots, weapon, and utility. They can't hold more than one weapon, for instance. The shield is a utility item, and switching takes a turn. 
+The player will have their weapon,  healing potions, and a shield that can be picked up from a defeated enemy. The weapon can subsequently be upgraded from defeating certain enemies.
 
 # 3. Coding Organization
 
