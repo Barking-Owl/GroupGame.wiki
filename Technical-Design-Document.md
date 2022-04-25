@@ -52,9 +52,9 @@ The battle is simply putting your character on the left side and the enemy on th
 
 * First Dungeon
 
-* Overworld
+* Overworld (**CUT**)
 
-Due to time, we may simply have the first two, and the game will end by defeating a boss at the second.
+Due to time, we may simply have the first two, and the game will end by defeating a boss at first dungeon.
 
 ## Credits
 
