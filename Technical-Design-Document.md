@@ -66,10 +66,10 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 
 | Class Name        | Programmer           | Completed?  |
 | ------------- |:-------------:| -----:|
-| Game Manager      | All | NO |
-| Canvas Managers     | All/TBD      |   NO  |
-| Player's Script     | Campinator      |   NO |
-| Enemy's Script (Basic)     | tcpeoples      |   NO |
+| Game Manager      | All | MOSTLY FINISHED |
+| Canvas Managers     | All/TBD      |   YES (apart from Overworld HUD)  |
+| Player's Script     | Campinator      |   MOSTLY FINISHED |
+| Enemy's Script (Basic)     | tcpeoples      |   MOSTLY FINISHED |
 | Boss Script(?)     | All/TBD      |   CUT (Depends on Enemy Script) |
 | Battle Script     | Barking-Owl      |   NO |
 | Inventory(?)     | All      |   CUT |
@@ -78,7 +78,7 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 
 The canvas manager will mainly be a matter of making it interact with menu options. The battle canvas is the most complex one and will interact with a battlemanager script.
 
-Enemy will have a script, it will have variables, and those will be determined by the enemy prefab. Spawning enemies will be done in the level editor.
+Enemy will have a script, it will have variables, and those will be determined by the enemy prefab. Spawning enemies will be done in the level editor. We need to decide base stats for players and enemies
 
 Since enemies are the source of loot, same with the boss (could simply check a boolean if they are the boss for prefabs), the chest script is low priority (**Cut** due to time).
 
