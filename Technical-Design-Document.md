@@ -48,9 +48,9 @@ Items would have been presented like a list. Icons for each of them are currentl
 
 The battle is simply putting your character on the left side and the enemy on the right, and with the battle UI/options on the bottom. For the rest, there are these levels:
 
-* Tutorial Dungeon
+* Tutorial Dungeon (DONE)
 
-* First Dungeon
+* First Dungeon (TO DO - Camera should also follow player)
 
 * Overworld (**CUT**)
 
