@@ -38,7 +38,7 @@ Because the game will have an inventory system and it is also an RPG, with the p
 | Boss Battle BG     | Barking-Owl      |   YES |
 | Menu & Inventory Icon(?)     | Campinator      |   CUT |
 | Item Icons(?)     | Campinator      |   CUT |
-| Health Hearts     | Barking-Owl      |   YES (May also just use number) |
+| Health Hearts     | Barking-Owl      |   CUT |
 | Attack Icons(?)     | Barking-Owl      |   CUT |
 | Inventory Grid (Box with Gradient) (?)    | Campinator      |   CUT |
 
@@ -70,7 +70,7 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 | Canvas Managers     | All/TBD      |   YES  |
 | Player's Script     | Campinator      |   YES |
 | Enemy's Script (Basic)     | tcpeoples      |   MOSTLY FINISHED |
-| Boss Script(?)     | All/TBD      |   CUT (Depends on Enemy Script) |
+| Boss Script(?)     | All/TBD      |   CUT |
 | Battle MANAGER     | Barking-Owl      |   YES |
 | Inventory(?)     | All      |   CUT |
 | Item/Weapons     | Campinator      |   ONLY HEALTH POTION |
@@ -88,7 +88,7 @@ Each item/weapon is its own object, and the inventory stores these in its list. 
 
 **(CUT)** The inventory is displayed like a list, in its contents. However, there may not be an inventory system, and instead there will be a simplified version of it. The items below are necessary, but the shortsword may replace the knife, and only the healing potion will accumulate stocks. The shield will be automatically equipped, and the "items" option in the battle will simply go to a heal, with a number corresponding to the number of potions the player has.
 
-As it seems the boss will be too similar to the enemy, for now they will use the enemy script.
+As it seems the boss will be too similar to the enemy, for now they will use the enemy script. The healing potion will be a value for Charlie, and not require its own script.
 
 | Item Name        | Programmer           | Completed?  |
 | ------------- |:-------------:| -----:|
