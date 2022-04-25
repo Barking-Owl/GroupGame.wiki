@@ -71,12 +71,12 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 | Player's Script     | Campinator      |   MOSTLY FINISHED |
 | Enemy's Script (Basic)     | tcpeoples      |   MOSTLY FINISHED |
 | Boss Script(?)     | All/TBD      |   CUT (Depends on Enemy Script) |
-| Battle Script     | Barking-Owl      |   NO |
+| Battle MANAGER     | Barking-Owl      |   YES |
 | Inventory(?)     | All      |   CUT |
 | Item/Weapons     | Campinator      |   NO |
 | Chest/Loot(?)     | All/TBD      |   CUT |
 
-The canvas manager will mainly be a matter of making it interact with menu options. The battle canvas is the most complex one and will interact with a battlemanager script.
+The canvas manager will mainly be a matter of making it interact with menu options. The battle canvas is the most complex one and will interact with a battlemanager script. The overworld HUD ought to have the player be able to heal and see their health.
 
 Enemy will have a script, it will have variables, and those will be determined by the enemy prefab. Spawning enemies will be done in the level editor. We need to decide base stats for players and enemies
 
