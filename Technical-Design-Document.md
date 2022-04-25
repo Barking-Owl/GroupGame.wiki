@@ -67,7 +67,7 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 | Class Name        | Programmer           | Completed?  |
 | ------------- |:-------------:| -----:|
 | Game Manager      | All | MOSTLY FINISHED |
-| Canvas Managers     | All/TBD      |   YES (apart from Overworld HUD)  |
+| Canvas Managers     | All/TBD      |   YES  |
 | Player's Script     | Campinator      |   MOSTLY FINISHED |
 | Enemy's Script (Basic)     | tcpeoples      |   MOSTLY FINISHED |
 | Boss Script(?)     | All/TBD      |   CUT (Depends on Enemy Script) |
