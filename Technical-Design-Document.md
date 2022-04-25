@@ -66,17 +66,17 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 
 | Class Name        | Programmer           | Completed?  |
 | ------------- |:-------------:| -----:|
-| Game Manager      | All | MOSTLY FINISHED |
+| Game Manager      | All | YES |
 | Canvas Managers     | All/TBD      |   YES  |
-| Player's Script     | Campinator      |   MOSTLY FINISHED |
+| Player's Script     | Campinator      |   YES |
 | Enemy's Script (Basic)     | tcpeoples      |   MOSTLY FINISHED |
 | Boss Script(?)     | All/TBD      |   CUT (Depends on Enemy Script) |
 | Battle MANAGER     | Barking-Owl      |   YES |
 | Inventory(?)     | All      |   CUT |
-| Item/Weapons     | Campinator      |   NO |
+| Item/Weapons     | Campinator      |   ONLY HEALTH POTION |
 | Chest/Loot(?)     | All/TBD      |   CUT |
 | Prefab Manager     | tcpeoples      |   YES |
-| Tutorial Manager     | All/TBD      |   MOSTLY FINISHED |
+| Tutorial Manager     | All/TBD      |   YES |
 
 The canvas manager will mainly be a matter of making it interact with menu options. The battle canvas is the most complex one and will interact with a battlemanager script. The overworld HUD ought to have the player be able to heal and see their health.
 
@@ -92,11 +92,11 @@ As it seems the boss will be too similar to the enemy, for now they will use the
 
 | Item Name        | Programmer           | Completed?  |
 | ------------- |:-------------:| -----:|
-| Starter Knife      | Campinator | NO |
-| Shortsword      | Campinator | NO |
+| Starter Knife      | Campinator | CUT |
+| Shortsword      | Campinator | CUT |
 | Healing Potion      | Campinator | NO |
-| Bow(?)      | Campinator | NO |
-| Shield      | Campinator | NO |
+| Bow(?)      | Campinator | CUT |
+| Shield      | Campinator | CUT |
 
 The player will have their weapon,  healing potions, and a shield that can be picked up from a defeated enemy. The weapon can subsequently be upgraded from defeating certain enemies.
 
