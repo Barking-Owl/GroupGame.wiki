@@ -106,7 +106,7 @@ The player will have their weapon,  healing potions, and a shield that can be pi
 
 ## UML Diagram
 
-![](/ClassDiagram2.png)
+![](https://github.com/Barking-Owl/GroupGame/blob/main/ClassDiagram2.png)
 We had Visual Studio make a UML Diagram.
 
 # 4. Coding Conventions 
