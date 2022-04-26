@@ -75,8 +75,10 @@ Some classes, such as game manager will be worked on by the whole team. For othe
 | Inventory(?)     | All      |   CUT |
 | Item/Weapons     | Campinator      |   ONLY HEALTH POTION |
 | Chest/Loot(?)     | All/TBD      |   CUT |
-| Prefab Manager     | tcpeoples      |   YES |
-| Tutorial Manager     | All/TBD      |   YES |
+| Prefab Manager     | tcpeoples      |   CUT |
+| Tutorial Manager     | Campinator      |   YES |
+| Door Script     | Campinator      |   YES |
+| moveCamera     | Campinator      |   NO |
 
 The canvas manager will mainly be a matter of making it interact with menu options. The battle canvas is the most complex one and will interact with a battlemanager script. The overworld HUD ought to have the player be able to heal and see their health.
 
